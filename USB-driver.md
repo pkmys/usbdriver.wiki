@@ -14,4 +14,3 @@ These features, together with the inherent hotplug capability of the design, mak
 
 
 
-_source: https://www.safaribooksonline.com/library/view/linux-device-drivers/0596005903/ch13.html_
